@@ -9,7 +9,7 @@ Pursuing postgrad in Finance at MQU. I build valuation models and AI powered too
  
  🏭 DCF valuation: Cleanaway (ASX: CWY), HOLD at A$2.42.
  
- 🤖 Income targeting model: 0.929 ROC AUC, finds 79% of high earners. 
+ 🤖 Predictive Modelling (Income Classification): 0.929 ROC AUC, finds 79% of high earners. 
 
 **Toolkit:** Excel, Python (pandas, sklearn), DCF and comps, Claude Code
 
