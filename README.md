@@ -8,6 +8,6 @@ Pursuing postgrad in Finance at MQU. I build valuation models and AI powered too
 - 🏭 Cleanaway (ASX: CWY) DCF valuation: HOLD at A$2.42
 - 🤖 Income classification model: 0.923 ROC AUC with Gradient Boosting
 
-**Toolkit:** Excel · Python (pandas, sklearn) · DCF and comps · building tools with AI
+**Toolkit:** Excel, Python (pandas, sklearn), DCF and comps, Claude Code
 
 Connect with me on 📫 [LinkedIn](https://www.linkedin.com/in/shimon-saha-843a9321b/)
