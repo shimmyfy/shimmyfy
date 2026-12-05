@@ -1,5 +1,5 @@
 ### Hey, I'm Shimon 👋
-Pursuing postgrad in Finance at Macquarie University. I build valuation models and AI powered tools for markets.
+I study capital markets, build valuation models and AI-powered tools for markets.
 
 **Right now:** researching whether GenAI pushes investors toward a bubble or away from it.
 
